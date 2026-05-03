@@ -1,0 +1,11 @@
+# build
+bin/
+obj/
+
+# packages
+packages/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
