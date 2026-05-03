@@ -18,3 +18,5 @@ O sistema permite o gerenciamento completo (CRUD) de alunos, livros e empréstim
 
 ## Objetivo
 Projeto acadêmico para prática de CRUD, modelagem de banco de dados relacional e integração entre interface gráfica e banco de dados.
+
+<img width="1919" height="1023" alt="Captura de tela 2026-05-02 230013" src="https://github.com/user-attachments/assets/595d0caf-9a5d-4fa3-9c1d-ba050f8a8575" />
